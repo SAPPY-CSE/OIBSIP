@@ -1,0 +1,26 @@
+Iris Flower Classification — Best Model Summary
+==================================================
+
+Best Model     : Logistic Regression
+Accuracy       : 0.9333
+Precision (Macro) : 0.9333
+Recall (Macro)    : 0.9333
+F1-Score (Macro)  : 0.9333
+
+Selection Criteria:
+  - Primary   : Highest test accuracy
+  - Tie-break : Highest macro F1-score
+
+Training/Testing Split:
+  - Training  : 80% (120 samples)
+  - Testing   : 20% (30 samples)
+  - Stratified split with random_state=42
+
+Models Compared:
+  1. Logistic Regression (with StandardScaler)
+  2. K-Nearest Neighbours (with StandardScaler, k=5)
+  3. Random Forest (200 trees)
+
+Note: Results are based on the Iris dataset from Scikit-learn
+and this specific train/test split. Performance may vary on
+other datasets or splits.
