@@ -1,0 +1,326 @@
+{
+  "pyproject.toml": {
+    "mtime": 1795808465.7984197,
+    "seen": 1795811596.655937,
+    "ast_hash": "7f1ee0557786f9192b0fcf07bb9f123c",
+    "semantic_hash": "7f1ee0557786f9192b0fcf07bb9f123c"
+  },
+  "scripts/audit_datasets.py": {
+    "mtime": 1795804924.9318576,
+    "seen": 1795811596.6559434,
+    "ast_hash": "40d243763a145fbdaf342b8a29e4addd",
+    "semantic_hash": "40d243763a145fbdaf342b8a29e4addd"
+  },
+  "src/unemployment_eda/__init__.py": {
+    "mtime": 1795808514.5843773,
+    "seen": 1795811596.6559465,
+    "ast_hash": "3c1c5891dee8c68538003daf24036adf",
+    "semantic_hash": "3c1c5891dee8c68538003daf24036adf"
+  },
+  "src/unemployment_eda/analysis/__init__.py": {
+    "mtime": 1795809438.687415,
+    "seen": 1795811596.6559484,
+    "ast_hash": "52bb18dbb75c5d212c9d33646b841690",
+    "semantic_hash": "52bb18dbb75c5d212c9d33646b841690"
+  },
+  "src/unemployment_eda/analysis/aggregation.py": {
+    "mtime": 1795809439.809634,
+    "seen": 1795811596.6559498,
+    "ast_hash": "2e21f1ec4d9cc923171b9e09759b970a",
+    "semantic_hash": "2e21f1ec4d9cc923171b9e09759b970a"
+  },
+  "src/unemployment_eda/analysis/correlation.py": {
+    "mtime": 1795809445.3286238,
+    "seen": 1795811596.655951,
+    "ast_hash": "4c88e7cb4c3eb88525514e4eeacf2282",
+    "semantic_hash": "4c88e7cb4c3eb88525514e4eeacf2282"
+  },
+  "src/unemployment_eda/analysis/covid_comparison.py": {
+    "mtime": 1795809444.0914056,
+    "seen": 1795811596.6559525,
+    "ast_hash": "6a44cbf58e4c6d62d74f021c69e5f784",
+    "semantic_hash": "6a44cbf58e4c6d62d74f021c69e5f784"
+  },
+  "src/unemployment_eda/analysis/regional.py": {
+    "mtime": 1795809441.1114426,
+    "seen": 1795811596.655954,
+    "ast_hash": "85d0d7b728efef51b3a2b117e3967981",
+    "semantic_hash": "85d0d7b728efef51b3a2b117e3967981"
+  },
+  "src/unemployment_eda/analysis/temporal.py": {
+    "mtime": 1795811097.5355897,
+    "seen": 1795811596.6559553,
+    "ast_hash": "0af49f0ed1693c5f5fdff1cd4594e190",
+    "semantic_hash": "0af49f0ed1693c5f5fdff1cd4594e190"
+  },
+  "src/unemployment_eda/config.py": {
+    "mtime": 1795808515.9991367,
+    "seen": 1795811596.6559563,
+    "ast_hash": "deb4e701092afd530a867bac7164fb5e",
+    "semantic_hash": "deb4e701092afd530a867bac7164fb5e"
+  },
+  "src/unemployment_eda/data/__init__.py": {
+    "mtime": 1795809001.727489,
+    "seen": 1795811596.6559575,
+    "ast_hash": "6769671873bee50e306a28ebf438731c",
+    "semantic_hash": "6769671873bee50e306a28ebf438731c"
+  },
+  "src/unemployment_eda/data/cleaning.py": {
+    "mtime": 1795809006.3625643,
+    "seen": 1795811596.6559591,
+    "ast_hash": "1e03d855508e5085636a60bd52bbe3d2",
+    "semantic_hash": "1e03d855508e5085636a60bd52bbe3d2"
+  },
+  "src/unemployment_eda/data/harmonization.py": {
+    "mtime": 1795809097.669201,
+    "seen": 1795811596.6559606,
+    "ast_hash": "77e813d9e05796c4e04729b99c0e88be",
+    "semantic_hash": "77e813d9e05796c4e04729b99c0e88be"
+  },
+  "src/unemployment_eda/data/loader.py": {
+    "mtime": 1795809002.779772,
+    "seen": 1795811596.6559622,
+    "ast_hash": "b8bedad9c6cdf7cc064f07d4645a95fb",
+    "semantic_hash": "b8bedad9c6cdf7cc064f07d4645a95fb"
+  },
+  "src/unemployment_eda/data/schema.py": {
+    "mtime": 1795809004.5516167,
+    "seen": 1795811596.6559634,
+    "ast_hash": "7a73cca12883a220acbe772d88f1ce6f",
+    "semantic_hash": "7a73cca12883a220acbe772d88f1ce6f"
+  },
+  "src/unemployment_eda/data/splitting.py": {
+    "mtime": 1795809010.8572237,
+    "seen": 1795811596.6559644,
+    "ast_hash": "175bc23b9246026cf2062920383be037",
+    "semantic_hash": "175bc23b9246026cf2062920383be037"
+  },
+  "src/unemployment_eda/data/validation.py": {
+    "mtime": 1795809007.9036474,
+    "seen": 1795811596.655966,
+    "ast_hash": "917ce5990c07b5daec9dd1af414ae053",
+    "semantic_hash": "917ce5990c07b5daec9dd1af414ae053"
+  },
+  "src/unemployment_eda/reporting/__init__.py": {
+    "mtime": 1795809446.883489,
+    "seen": 1795811596.655967,
+    "ast_hash": "bb209d9c78dbadf1703be51720221f4a",
+    "semantic_hash": "bb209d9c78dbadf1703be51720221f4a"
+  },
+  "src/unemployment_eda/reporting/summaries.py": {
+    "mtime": 1795811098.7449958,
+    "seen": 1795811596.6559682,
+    "ast_hash": "54a4bfa230b69451eff5b124a042b53f",
+    "semantic_hash": "54a4bfa230b69451eff5b124a042b53f"
+  },
+  "src/unemployment_eda/visualization/__init__.py": {
+    "mtime": 1795810258.9661539,
+    "seen": 1795811596.6559696,
+    "ast_hash": "95b3bacacdef5f7a378e0ba46801475b",
+    "semantic_hash": "95b3bacacdef5f7a378e0ba46801475b"
+  },
+  "src/unemployment_eda/visualization/charts.py": {
+    "mtime": 1795811095.9658039,
+    "seen": 1795811596.6559708,
+    "ast_hash": "b70583b450a6a3cfebc60559507fb1e9",
+    "semantic_hash": "b70583b450a6a3cfebc60559507fb1e9"
+  },
+  "src/unemployment_eda/visualization/style.py": {
+    "mtime": 1795810365.1137068,
+    "seen": 1795811596.655972,
+    "ast_hash": "d5e13a82b58c285cbadcd1d71bfd70a6",
+    "semantic_hash": "d5e13a82b58c285cbadcd1d71bfd70a6"
+  },
+  "tests/conftest.py": {
+    "mtime": 1795809043.1098673,
+    "seen": 1795811596.6559737,
+    "ast_hash": "6e86b59db518c3da5bf552d439ace32d",
+    "semantic_hash": "6e86b59db518c3da5bf552d439ace32d"
+  },
+  "tests/test_aggregation.py": {
+    "mtime": 1795809677.5362089,
+    "seen": 1795811596.6559749,
+    "ast_hash": "304bc115bb1b5cf33c6cc85b476f1957",
+    "semantic_hash": "304bc115bb1b5cf33c6cc85b476f1957"
+  },
+  "tests/test_analysis_regional_temporal_corr.py": {
+    "mtime": 1795809680.1545177,
+    "seen": 1795811596.6559763,
+    "ast_hash": "acafa870b1273722ee95b69d566b2253",
+    "semantic_hash": "acafa870b1273722ee95b69d566b2253"
+  },
+  "tests/test_cleaning.py": {
+    "mtime": 1795809044.3232825,
+    "seen": 1795811596.6559775,
+    "ast_hash": "43ff8c20f7c975915317a9a24722f2c6",
+    "semantic_hash": "43ff8c20f7c975915317a9a24722f2c6"
+  },
+  "tests/test_covid_comparison.py": {
+    "mtime": 1795809678.767369,
+    "seen": 1795811596.6559787,
+    "ast_hash": "c962a84017de668b85e7b97e8a40880c",
+    "semantic_hash": "c962a84017de668b85e7b97e8a40880c"
+  },
+  "tests/test_harmonization.py": {
+    "mtime": 1795809069.4295273,
+    "seen": 1795811596.6559803,
+    "ast_hash": "694f8c39b53c8409f535904b11421057",
+    "semantic_hash": "694f8c39b53c8409f535904b11421057"
+  },
+  "tests/test_scaffold.py": {
+    "mtime": 1795808567.0701106,
+    "seen": 1795811596.6559813,
+    "ast_hash": "971f9ca070d1b94eec91731090229401",
+    "semantic_hash": "971f9ca070d1b94eec91731090229401"
+  },
+  "tests/test_splitting.py": {
+    "mtime": 1795809049.5691106,
+    "seen": 1795811596.6559825,
+    "ast_hash": "80babb96a426ed476966a9e8283f5d10",
+    "semantic_hash": "80babb96a426ed476966a9e8283f5d10"
+  },
+  "tests/test_validation.py": {
+    "mtime": 1795809046.1103983,
+    "seen": 1795811596.655984,
+    "ast_hash": "0ff91da14a6e97bc71a660eeb2ef71fc",
+    "semantic_hash": "0ff91da14a6e97bc71a660eeb2ef71fc"
+  },
+  "tests/test_visualization.py": {
+    "mtime": 1795811150.6752498,
+    "seen": 1795811596.655985,
+    "ast_hash": "1b116fe618a46185718b511b1fd09ccd",
+    "semantic_hash": "1b116fe618a46185718b511b1fd09ccd"
+  },
+  ".planning/PROJECT.md": {
+    "mtime": 1795808630.751121,
+    "seen": 1795811596.6559865,
+    "ast_hash": "d47b2f91827dacabbce952e44f37b674",
+    "semantic_hash": "d47b2f91827dacabbce952e44f37b674"
+  },
+  ".planning/REQUIREMENTS.md": {
+    "mtime": 1795810755.2788396,
+    "seen": 1795811596.6559877,
+    "ast_hash": "ec6b72175ece6e47cebae8adf0c783ae",
+    "semantic_hash": "ec6b72175ece6e47cebae8adf0c783ae"
+  },
+  ".planning/ROADMAP.md": {
+    "mtime": 1795810799.9147067,
+    "seen": 1795811596.655989,
+    "ast_hash": "db83a0b47be2766f07c8af7e09dd86d4",
+    "semantic_hash": "db83a0b47be2766f07c8af7e09dd86d4"
+  },
+  ".planning/STATE.md": {
+    "mtime": 1795810785.9719505,
+    "seen": 1795811596.6559906,
+    "ast_hash": "b7ce7911081d11f176436c667e112bf1",
+    "semantic_hash": "b7ce7911081d11f176436c667e112bf1"
+  },
+  ".planning/phases/00-dataset-audit/00-CONTEXT.md": {
+    "mtime": 1795807994.1326923,
+    "seen": 1795811596.6559918,
+    "ast_hash": "0f08966a05b7cee34ac999c09648a181",
+    "semantic_hash": "0f08966a05b7cee34ac999c09648a181"
+  },
+  ".planning/phases/00-dataset-audit/00-VERIFICATION.md": {
+    "mtime": 1795807996.1681223,
+    "seen": 1795811596.6559927,
+    "ast_hash": "0590d258dbb81eafb270a08310549924",
+    "semantic_hash": "0590d258dbb81eafb270a08310549924"
+  },
+  ".planning/phases/01-project-scaffold/01-CONTEXT.md": {
+    "mtime": 1795808632.000539,
+    "seen": 1795811596.6559942,
+    "ast_hash": "8a5e8654a2944aebe8646ddbde653e6d",
+    "semantic_hash": "8a5e8654a2944aebe8646ddbde653e6d"
+  },
+  ".planning/phases/01-project-scaffold/01-VERIFICATION.md": {
+    "mtime": 1795808633.284962,
+    "seen": 1795811596.6559951,
+    "ast_hash": "a13e44dc6c0b2d0ae51e19ed5f7f556e",
+    "semantic_hash": "a13e44dc6c0b2d0ae51e19ed5f7f556e"
+  },
+  ".planning/phases/02-data-pipeline/02-CONTEXT.md": {
+    "mtime": 1795809154.8242104,
+    "seen": 1795811596.6559963,
+    "ast_hash": "4abff1b3ae174bdbede35ef38fdfb518",
+    "semantic_hash": "4abff1b3ae174bdbede35ef38fdfb518"
+  },
+  ".planning/phases/02-data-pipeline/02-VERIFICATION.md": {
+    "mtime": 1795809180.6587741,
+    "seen": 1795811596.6559975,
+    "ast_hash": "dcfad4ff4ec1d93d8141f09fac0e5c34",
+    "semantic_hash": "dcfad4ff4ec1d93d8141f09fac0e5c34"
+  },
+  ".planning/phases/03-analysis-layer/03-CONTEXT.md": {
+    "mtime": 1795809785.2111404,
+    "seen": 1795811596.6559987,
+    "ast_hash": "966761800be3642b7f544ac5056dd33c",
+    "semantic_hash": "966761800be3642b7f544ac5056dd33c"
+  },
+  ".planning/phases/03-analysis-layer/03-VERIFICATION.md": {
+    "mtime": 1795809786.4756184,
+    "seen": 1795811596.6560006,
+    "ast_hash": "f0a9c21daddefa2758ecce7bf69f8b7c",
+    "semantic_hash": "f0a9c21daddefa2758ecce7bf69f8b7c"
+  },
+  ".planning/phases/04-visualization-notebook/04-CONTEXT.md": {
+    "mtime": 1795810756.4954722,
+    "seen": 1795811596.6560018,
+    "ast_hash": "067219708407a127ff00444e79271bb5",
+    "semantic_hash": "067219708407a127ff00444e79271bb5"
+  },
+  ".planning/phases/04-visualization-notebook/04-VERIFICATION.md": {
+    "mtime": 1795810758.1055336,
+    "seen": 1795811596.656003,
+    "ast_hash": "1baca043ff172167e8fb6fb405edb1a3",
+    "semantic_hash": "1baca043ff172167e8fb6fb405edb1a3"
+  },
+  "AGENTS.md": {
+    "mtime": 1795808462.2576685,
+    "seen": 1795811596.6560042,
+    "ast_hash": "9e16dc482ddfd435ef606e5bc20ba226",
+    "semantic_hash": "9e16dc482ddfd435ef606e5bc20ba226"
+  },
+  "README.md": {
+    "mtime": 1795810808.9060185,
+    "seen": 1795811596.6560054,
+    "ast_hash": "66016032f99f0e1f463892b2430d630a",
+    "semantic_hash": "66016032f99f0e1f463892b2430d630a"
+  },
+  "UNEMPLOYMENT_ANALYSIS_PROJECT_GUIDE_UPDATED.md": {
+    "mtime": 1795808477.83681,
+    "seen": 1795811596.6560063,
+    "ast_hash": "15a00682ab2f448c734c02a1269517c2",
+    "semantic_hash": "15a00682ab2f448c734c02a1269517c2"
+  },
+  "outputs/reports/analysis_report.md": {
+    "mtime": 1795809701.1593447,
+    "seen": 1795811596.6560078,
+    "ast_hash": "2a03f4738ea30122cfdec50cd6da2486",
+    "semantic_hash": "2a03f4738ea30122cfdec50cd6da2486"
+  },
+  "outputs/reports/data_pipeline_report.md": {
+    "mtime": 1795809111.8448877,
+    "seen": 1795811596.656009,
+    "ast_hash": "e6ab3bf075798c73a829dd6f910c5e48",
+    "semantic_hash": "e6ab3bf075798c73a829dd6f910c5e48"
+  },
+  "outputs/reports/dataset_audit.md": {
+    "mtime": 1795804957.0670874,
+    "seen": 1795811596.65601,
+    "ast_hash": "38750bd4251be9a6ea3501bb36378949",
+    "semantic_hash": "38750bd4251be9a6ea3501bb36378949"
+  },
+  "outputs/reports/dataset_selection_addendum.md": {
+    "mtime": 1795807955.3583934,
+    "seen": 1795811596.6560113,
+    "ast_hash": "7a44062d9b3d1a3a8f063496337fd1d7",
+    "semantic_hash": "7a44062d9b3d1a3a8f063496337fd1d7"
+  },
+  "outputs/reports/train_test_split_report.md": {
+    "mtime": 1795809111.814645,
+    "seen": 1795811596.6560123,
+    "ast_hash": "5c4ca83360c2f5cacc057a5ae4f6d6b0",
+    "semantic_hash": "5c4ca83360c2f5cacc057a5ae4f6d6b0"
+  }
+}

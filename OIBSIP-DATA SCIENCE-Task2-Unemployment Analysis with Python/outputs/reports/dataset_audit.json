@@ -1,0 +1,1875 @@
+{
+  "audit_timestamp_utc": "2026-11-27T18:42:37Z",
+  "sources": {
+    "dataset_a": {
+      "name": "Dataset A \u2014 Unemployment in India",
+      "kaggle_ref": "gokulrajkmv/unemployment-in-india",
+      "kaggle_url": "https://www.kaggle.com/datasets/gokulrajkmv/unemployment-in-india",
+      "creator": "Gokul Raj Kuppan",
+      "version": 5,
+      "last_updated": "2020-11-05T12:41:41.57Z",
+      "total_bytes": 65317,
+      "license_kaggle_api": "Other (specified in description)",
+      "upstream_source": "https://unemploymentinindia.cmie.com/",
+      "description_note": "Kaggle description erroneously labels 'Estimated Employed' as 'percentage of people employed', whereas the file values are headcounts."
+    },
+    "dataset_b": {
+      "name": "Dataset B \u2014 Impact of COVID19 on unemployment rate in India",
+      "kaggle_ref": "ysthehurricane/impact-of-covid19-on-unemployment-rate-in-india",
+      "kaggle_url": "https://www.kaggle.com/datasets/ysthehurricane/impact-of-covid19-on-unemployment-rate-in-india",
+      "creator": "Yash Patel",
+      "version": 1,
+      "last_updated": "2021-09-17T03:07:23.853Z",
+      "total_bytes": 500855,
+      "license_kaggle_api": "Database: Open Database, Contents: Database Contents",
+      "upstream_source": "https://unemploymentinindia.cmie.com/",
+      "description_note": "Distributed as 9 comma-separated .txt files with a 1-line title banner above the CSV header."
+    }
+  },
+  "files": [
+    {
+      "source_dataset": "dataset_a",
+      "file_name": "Unemployment in India.csv",
+      "relative_path": "data/raw/dataset_a/Unemployment in India.csv",
+      "file_size_bytes": 47043,
+      "sha256_prefix": "e7a4cc847297",
+      "banner_line": null,
+      "row_count": 768,
+      "non_empty_row_count": 740,
+      "column_count": 7,
+      "empty_row_count": 28,
+      "exact_duplicate_all_rows": 27,
+      "exact_duplicate_non_empty_rows": 0,
+      "logical_key": [
+        "region",
+        "month",
+        "area"
+      ],
+      "logical_key_duplicates": 0,
+      "date_min": "2019-05-31",
+      "date_max": "2020-06-30",
+      "valid_date_count": 740,
+      "invalid_date_count": 0,
+      "unique_months": 14,
+      "frequency_counts": {
+        "Monthly": 740
+      },
+      "unique_region_count": 28,
+      "regions": [
+        "Andhra Pradesh",
+        "Assam",
+        "Bihar",
+        "Chandigarh",
+        "Chhattisgarh",
+        "Delhi",
+        "Goa",
+        "Gujarat",
+        "Haryana",
+        "Himachal Pradesh",
+        "Jammu & Kashmir",
+        "Jharkhand",
+        "Karnataka",
+        "Kerala",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Meghalaya",
+        "Odisha",
+        "Puducherry",
+        "Punjab",
+        "Rajasthan",
+        "Sikkim",
+        "Tamil Nadu",
+        "Telangana",
+        "Tripura",
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "West Bengal"
+      ],
+      "area_counts": {
+        "Urban": 381,
+        "Rural": 359
+      },
+      "region_group_counts": {},
+      "columns": [
+        {
+          "raw_column": "Region",
+          "stripped_column": "Region",
+          "normalised_column": "region",
+          "dtype": "str",
+          "non_null_count": 740,
+          "null_count": 28,
+          "null_pct": 3.65,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Date",
+          "stripped_column": "Date",
+          "normalised_column": "date",
+          "dtype": "str",
+          "non_null_count": 740,
+          "null_count": 28,
+          "null_pct": 3.65,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Frequency",
+          "stripped_column": "Frequency",
+          "normalised_column": "frequency",
+          "dtype": "str",
+          "non_null_count": 740,
+          "null_count": 28,
+          "null_pct": 3.65,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Estimated Unemployment Rate (%)",
+          "stripped_column": "Estimated Unemployment Rate (%)",
+          "normalised_column": "unemployment_rate",
+          "dtype": "float64",
+          "non_null_count": 740,
+          "null_count": 28,
+          "null_pct": 3.65,
+          "numeric_stats": {
+            "min": 0.0,
+            "max": 76.74,
+            "mean": 11.7879,
+            "median": 8.35,
+            "std": 10.7213,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Employed",
+          "stripped_column": "Estimated Employed",
+          "normalised_column": "estimated_employed",
+          "dtype": "float64",
+          "non_null_count": 740,
+          "null_count": 28,
+          "null_pct": 3.65,
+          "numeric_stats": {
+            "min": 49420.0,
+            "max": 45777509.0,
+            "mean": 7204460.0257,
+            "median": 4744178.5,
+            "std": 8087988.4295,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Labour Participation Rate (%)",
+          "stripped_column": "Estimated Labour Participation Rate (%)",
+          "normalised_column": "labour_participation_rate",
+          "dtype": "float64",
+          "non_null_count": 740,
+          "null_count": 28,
+          "null_pct": 3.65,
+          "numeric_stats": {
+            "min": 13.33,
+            "max": 72.57,
+            "mean": 42.6301,
+            "median": 41.16,
+            "std": 8.1111,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": "Area",
+          "stripped_column": "Area",
+          "normalised_column": "area",
+          "dtype": "str",
+          "non_null_count": 740,
+          "null_count": 28,
+          "null_pct": 3.65,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        }
+      ],
+      "recommendation": "Primary canonical candidate",
+      "recommendation_reason": "Provides state-month-area (Rural/Urban) granularity across 28 Indian states/UTs (May 2019-Jun 2020) with all three required CMIE metrics."
+    },
+    {
+      "source_dataset": "dataset_a",
+      "file_name": "Unemployment_Rate_upto_11_2020.csv",
+      "relative_path": "data/raw/dataset_a/Unemployment_Rate_upto_11_2020.csv",
+      "file_size_bytes": 18274,
+      "sha256_prefix": "51bdb8f26de8",
+      "banner_line": null,
+      "row_count": 267,
+      "non_empty_row_count": 267,
+      "column_count": 9,
+      "empty_row_count": 0,
+      "exact_duplicate_all_rows": 0,
+      "exact_duplicate_non_empty_rows": 0,
+      "logical_key": [
+        "region",
+        "month"
+      ],
+      "logical_key_duplicates": 0,
+      "date_min": "2020-01-31",
+      "date_max": "2020-10-31",
+      "valid_date_count": 267,
+      "invalid_date_count": 0,
+      "unique_months": 10,
+      "frequency_counts": {
+        "M": 267
+      },
+      "unique_region_count": 27,
+      "regions": [
+        "Andhra Pradesh",
+        "Assam",
+        "Bihar",
+        "Chhattisgarh",
+        "Delhi",
+        "Goa",
+        "Gujarat",
+        "Haryana",
+        "Himachal Pradesh",
+        "Jammu & Kashmir",
+        "Jharkhand",
+        "Karnataka",
+        "Kerala",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Meghalaya",
+        "Odisha",
+        "Puducherry",
+        "Punjab",
+        "Rajasthan",
+        "Sikkim",
+        "Tamil Nadu",
+        "Telangana",
+        "Tripura",
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "West Bengal"
+      ],
+      "area_counts": {},
+      "region_group_counts": {
+        "North": 79,
+        "South": 60,
+        "West": 50,
+        "East": 40,
+        "Northeast": 38
+      },
+      "columns": [
+        {
+          "raw_column": "Region",
+          "stripped_column": "Region",
+          "normalised_column": "region",
+          "dtype": "str",
+          "non_null_count": 267,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Date",
+          "stripped_column": "Date",
+          "normalised_column": "date",
+          "dtype": "str",
+          "non_null_count": 267,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Frequency",
+          "stripped_column": "Frequency",
+          "normalised_column": "frequency",
+          "dtype": "str",
+          "non_null_count": 267,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Estimated Unemployment Rate (%)",
+          "stripped_column": "Estimated Unemployment Rate (%)",
+          "normalised_column": "unemployment_rate",
+          "dtype": "float64",
+          "non_null_count": 267,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 0.5,
+            "max": 75.85,
+            "mean": 12.2369,
+            "median": 9.65,
+            "std": 10.8033,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Employed",
+          "stripped_column": "Estimated Employed",
+          "normalised_column": "estimated_employed",
+          "dtype": "int64",
+          "non_null_count": 267,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 117542.0,
+            "max": 59433759.0,
+            "mean": 13962105.7228,
+            "median": 9732417.0,
+            "std": 13366318.3597,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Labour Participation Rate (%)",
+          "stripped_column": "Estimated Labour Participation Rate (%)",
+          "normalised_column": "labour_participation_rate",
+          "dtype": "float64",
+          "non_null_count": 267,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 16.77,
+            "max": 69.69,
+            "mean": 41.6816,
+            "median": 40.39,
+            "std": 7.8454,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": "Region.1",
+          "stripped_column": "Region.1",
+          "normalised_column": "region_group",
+          "dtype": "str",
+          "non_null_count": 267,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": "longitude",
+          "stripped_column": "longitude",
+          "normalised_column": "longitude",
+          "dtype": "float64",
+          "non_null_count": 267,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 10.8505,
+            "max": 33.7782,
+            "mean": 22.826,
+            "median": 23.6102,
+            "std": 6.2707,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": "latitude",
+          "stripped_column": "latitude",
+          "normalised_column": "latitude",
+          "dtype": "float64",
+          "non_null_count": 267,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 71.1924,
+            "max": 92.9376,
+            "mean": 80.5324,
+            "median": 79.0193,
+            "std": 5.8317,
+            "coercion_losses": 0
+          }
+        }
+      ],
+      "recommendation": "Supplementary candidate (separate track only; do not concatenate)",
+      "recommendation_reason": "State-month Total grain only (Jan-Oct 2020, ends Oct despite filename), excludes Chandigarh, has swapped lat/long headers and duplicate 'Region' column, and differs from A1 weighted rates by up to 20.08 pp in May 2020."
+    },
+    {
+      "source_dataset": "dataset_b",
+      "file_name": "Unemployment_Rate_M_Rural.txt",
+      "relative_path": "data/raw/dataset_b/Unemployment_Rate_M_Rural.txt",
+      "file_size_bytes": 91928,
+      "sha256_prefix": "4d6de781427b",
+      "banner_line": "Unemployment_Rate : Rural",
+      "row_count": 1775,
+      "non_empty_row_count": 1775,
+      "column_count": 6,
+      "empty_row_count": 0,
+      "exact_duplicate_all_rows": 0,
+      "exact_duplicate_non_empty_rows": 0,
+      "logical_key": [
+        "region",
+        "month"
+      ],
+      "logical_key_duplicates": 0,
+      "date_min": "2016-01-31",
+      "date_max": "2021-08-31",
+      "valid_date_count": 1775,
+      "invalid_date_count": 0,
+      "unique_months": 68,
+      "frequency_counts": {
+        "M": 1775
+      },
+      "unique_region_count": 28,
+      "regions": [
+        "Andhra Pradesh",
+        "Assam",
+        "Bihar",
+        "Chhattisgarh",
+        "Delhi",
+        "Goa",
+        "Gujarat",
+        "Haryana",
+        "Himachal Pradesh",
+        "India",
+        "Jammu & Kashmir",
+        "Jharkhand",
+        "Karnataka",
+        "Kerala",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Meghalaya",
+        "Odisha",
+        "Puducherry",
+        "Punjab",
+        "Rajasthan",
+        "Sikkim",
+        "Tamil Nadu",
+        "Telangana",
+        "Tripura",
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "West Bengal"
+      ],
+      "area_counts": {},
+      "region_group_counts": {},
+      "columns": [
+        {
+          "raw_column": "Region",
+          "stripped_column": "Region",
+          "normalised_column": "region",
+          "dtype": "str",
+          "non_null_count": 1775,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Date",
+          "stripped_column": "Date",
+          "normalised_column": "date",
+          "dtype": "str",
+          "non_null_count": 1775,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Frequency",
+          "stripped_column": "Frequency",
+          "normalised_column": "frequency",
+          "dtype": "str",
+          "non_null_count": 1775,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Estimated Unemployment Rate (%)",
+          "stripped_column": "Estimated Unemployment Rate (%)",
+          "normalised_column": "unemployment_rate",
+          "dtype": "float64",
+          "non_null_count": 1775,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 0.0,
+            "max": 74.51,
+            "mean": 7.7198,
+            "median": 5.73,
+            "std": 7.1264,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Employed",
+          "stripped_column": "Estimated Employed",
+          "normalised_column": "estimated_employed",
+          "dtype": "float64",
+          "non_null_count": 1775,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 49420.0,
+            "max": 288344900.0,
+            "mean": 20763105.9746,
+            "median": 9483848.0,
+            "std": 51342108.9443,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Labour Participation Rate (%)",
+          "stripped_column": "Estimated Labour Participation Rate (%)",
+          "normalised_column": "labour_participation_rate",
+          "dtype": "float64",
+          "non_null_count": 1775,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 13.33,
+            "max": 79.13,
+            "mean": 45.1094,
+            "median": 43.67,
+            "std": 7.8978,
+            "coercion_losses": 0
+          }
+        }
+      ],
+      "recommendation": "Rejected for merging (reference only)",
+      "recommendation_reason": "Comma-separated .txt with title banner; mixes national 'India' row with 27 states (excludes Chandigarh); later CMIE revision vintage differs from A1 by up to 22.37 pp in overlapping May 2020 Rural observations."
+    },
+    {
+      "source_dataset": "dataset_b",
+      "file_name": "Unemployment_Rate_M_Urban.txt",
+      "relative_path": "data/raw/dataset_b/Unemployment_Rate_M_Urban.txt",
+      "file_size_bytes": 96791,
+      "sha256_prefix": "9737ec27248a",
+      "banner_line": "Unemployment_Rate : Urban",
+      "row_count": 1882,
+      "non_empty_row_count": 1882,
+      "column_count": 6,
+      "empty_row_count": 0,
+      "exact_duplicate_all_rows": 0,
+      "exact_duplicate_non_empty_rows": 0,
+      "logical_key": [
+        "region",
+        "month"
+      ],
+      "logical_key_duplicates": 0,
+      "date_min": "2016-01-31",
+      "date_max": "2021-08-31",
+      "valid_date_count": 1882,
+      "invalid_date_count": 0,
+      "unique_months": 68,
+      "frequency_counts": {
+        "M": 1882
+      },
+      "unique_region_count": 29,
+      "regions": [
+        "Andhra Pradesh",
+        "Assam",
+        "Bihar",
+        "Chandigarh",
+        "Chhattisgarh",
+        "Delhi",
+        "Goa",
+        "Gujarat",
+        "Haryana",
+        "Himachal Pradesh",
+        "India",
+        "Jammu & Kashmir",
+        "Jharkhand",
+        "Karnataka",
+        "Kerala",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Meghalaya",
+        "Odisha",
+        "Puducherry",
+        "Punjab",
+        "Rajasthan",
+        "Sikkim",
+        "Tamil Nadu",
+        "Telangana",
+        "Tripura",
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "West Bengal"
+      ],
+      "area_counts": {},
+      "region_group_counts": {},
+      "columns": [
+        {
+          "raw_column": "Region",
+          "stripped_column": "Region",
+          "normalised_column": "region",
+          "dtype": "str",
+          "non_null_count": 1882,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Date",
+          "stripped_column": "Date",
+          "normalised_column": "date",
+          "dtype": "str",
+          "non_null_count": 1882,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Frequency",
+          "stripped_column": "Frequency",
+          "normalised_column": "frequency",
+          "dtype": "str",
+          "non_null_count": 1882,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Estimated Unemployment Rate (%)",
+          "stripped_column": "Estimated Unemployment Rate (%)",
+          "normalised_column": "unemployment_rate",
+          "dtype": "float64",
+          "non_null_count": 1882,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 0.0,
+            "max": 76.74,
+            "mean": 9.6903,
+            "median": 7.395,
+            "std": 7.9286,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Employed",
+          "stripped_column": "Estimated Employed",
+          "normalised_column": "estimated_employed",
+          "dtype": "float64",
+          "non_null_count": 1882,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 64538.0,
+            "max": 131823413.0,
+            "mean": 9026198.0489,
+            "median": 3270313.5,
+            "std": 23048872.9247,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Labour Participation Rate (%)",
+          "stripped_column": "Estimated Labour Participation Rate (%)",
+          "normalised_column": "labour_participation_rate",
+          "dtype": "float64",
+          "non_null_count": 1882,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 20.51,
+            "max": 73.05,
+            "mean": 41.4573,
+            "median": 41.15,
+            "std": 5.7456,
+            "coercion_losses": 0
+          }
+        }
+      ],
+      "recommendation": "Rejected for merging (reference only)",
+      "recommendation_reason": "Comma-separated .txt with title banner; mixes national 'India' row with 28 states/UTs; later CMIE revision vintage differs from A1 by up to 19.60 pp in overlapping May 2020 Urban observations."
+    },
+    {
+      "source_dataset": "dataset_b",
+      "file_name": "Unemployment_Rate_M_Total.txt",
+      "relative_path": "data/raw/dataset_b/Unemployment_Rate_M_Total.txt",
+      "file_size_bytes": 94466,
+      "sha256_prefix": "dddec13210a1",
+      "banner_line": "Unemployment_Rate : Total",
+      "row_count": 1822,
+      "non_empty_row_count": 1822,
+      "column_count": 6,
+      "empty_row_count": 0,
+      "exact_duplicate_all_rows": 0,
+      "exact_duplicate_non_empty_rows": 0,
+      "logical_key": [
+        "region",
+        "month"
+      ],
+      "logical_key_duplicates": 0,
+      "date_min": "2016-01-31",
+      "date_max": "2021-08-31",
+      "valid_date_count": 1822,
+      "invalid_date_count": 0,
+      "unique_months": 68,
+      "frequency_counts": {
+        "M": 1822
+      },
+      "unique_region_count": 28,
+      "regions": [
+        "Andhra Pradesh",
+        "Assam",
+        "Bihar",
+        "Chhattisgarh",
+        "Delhi",
+        "Goa",
+        "Gujarat",
+        "Haryana",
+        "Himachal Pradesh",
+        "India",
+        "Jammu & Kashmir",
+        "Jharkhand",
+        "Karnataka",
+        "Kerala",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Meghalaya",
+        "Odisha",
+        "Puducherry",
+        "Punjab",
+        "Rajasthan",
+        "Sikkim",
+        "Tamil Nadu",
+        "Telangana",
+        "Tripura",
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "West Bengal"
+      ],
+      "area_counts": {},
+      "region_group_counts": {},
+      "columns": [
+        {
+          "raw_column": "Region",
+          "stripped_column": "Region",
+          "normalised_column": "region",
+          "dtype": "str",
+          "non_null_count": 1822,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Date",
+          "stripped_column": "Date",
+          "normalised_column": "date",
+          "dtype": "str",
+          "non_null_count": 1822,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Frequency",
+          "stripped_column": "Frequency",
+          "normalised_column": "frequency",
+          "dtype": "str",
+          "non_null_count": 1822,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Estimated Unemployment Rate (%)",
+          "stripped_column": "Estimated Unemployment Rate (%)",
+          "normalised_column": "unemployment_rate",
+          "dtype": "float64",
+          "non_null_count": 1822,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 0.0,
+            "max": 75.85,
+            "mean": 8.3196,
+            "median": 6.365,
+            "std": 7.1748,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Employed",
+          "stripped_column": "Estimated Employed",
+          "normalised_column": "estimated_employed",
+          "dtype": "float64",
+          "non_null_count": 1822,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 117542.0,
+            "max": 418463537.0,
+            "mean": 29592983.8568,
+            "median": 10899773.5,
+            "std": 74000276.4857,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Labour Participation Rate (%)",
+          "stripped_column": "Estimated Labour Participation Rate (%)",
+          "normalised_column": "labour_participation_rate",
+          "dtype": "float64",
+          "non_null_count": 1822,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 16.77,
+            "max": 72.36,
+            "mean": 43.764,
+            "median": 42.835,
+            "std": 6.5619,
+            "coercion_losses": 0
+          }
+        }
+      ],
+      "recommendation": "Rejected for merging (internal formula check only)",
+      "recommendation_reason": "Comma-separated .txt with title banner; Total state+India grain lacking Chandigarh; differs from A2 in Sept-Oct 2020 revisions. Used only to empirically confirm weighted(Rural+Urban) matches CMIE Total within 0.009 pp."
+    },
+    {
+      "source_dataset": "dataset_b",
+      "file_name": "Unemployment_Rate_W_Rural.txt",
+      "relative_path": "data/raw/dataset_b/Unemployment_Rate_W_Rural.txt",
+      "file_size_bytes": 14772,
+      "sha256_prefix": "b837aa73e841",
+      "banner_line": "Unemployment_Rate : Rural",
+      "row_count": 298,
+      "non_empty_row_count": 298,
+      "column_count": 6,
+      "empty_row_count": 0,
+      "exact_duplicate_all_rows": 0,
+      "exact_duplicate_non_empty_rows": 0,
+      "logical_key": [
+        "region",
+        "date"
+      ],
+      "logical_key_duplicates": 0,
+      "date_min": "2016-01-03",
+      "date_max": "2021-09-12",
+      "valid_date_count": 298,
+      "invalid_date_count": 0,
+      "unique_months": 69,
+      "frequency_counts": {
+        "W": 298
+      },
+      "unique_region_count": 1,
+      "regions": [
+        "India"
+      ],
+      "area_counts": {},
+      "region_group_counts": {},
+      "columns": [
+        {
+          "raw_column": "Region",
+          "stripped_column": "Region",
+          "normalised_column": "region",
+          "dtype": "str",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Date",
+          "stripped_column": "Date",
+          "normalised_column": "date",
+          "dtype": "str",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Frequency",
+          "stripped_column": "Frequency",
+          "normalised_column": "frequency",
+          "dtype": "str",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Estimated Unemployment Rate (%)",
+          "stripped_column": "Estimated Unemployment Rate (%)",
+          "normalised_column": "unemployment_rate",
+          "dtype": "float64",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 2.51,
+            "max": 26.69,
+            "mean": 7.0394,
+            "median": 6.565,
+            "std": 3.6185,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Employed",
+          "stripped_column": "Estimated Employed",
+          "normalised_column": "estimated_employed",
+          "dtype": "float64",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 185213224.0,
+            "max": 307672739.0,
+            "mean": 273520395.3188,
+            "median": 275847698.5,
+            "std": 15932029.8348,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Labour Participation Rate (%)",
+          "stripped_column": "Estimated Labour Participation Rate (%)",
+          "normalised_column": "labour_participation_rate",
+          "dtype": "float64",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 34.09,
+            "max": 51.96,
+            "mean": 44.2678,
+            "median": 44.17,
+            "std": 2.526,
+            "coercion_losses": 0
+          }
+        }
+      ],
+      "recommendation": "Rejected (incompatible grain/frequency)",
+      "recommendation_reason": "Weekly national ('India' only) Rural series; no state breakdown."
+    },
+    {
+      "source_dataset": "dataset_b",
+      "file_name": "Unemployment_Rate_W_Urban.txt",
+      "relative_path": "data/raw/dataset_b/Unemployment_Rate_W_Urban.txt",
+      "file_size_bytes": 14799,
+      "sha256_prefix": "cf11b87708af",
+      "banner_line": "Unemployment_Rate : Urban",
+      "row_count": 298,
+      "non_empty_row_count": 298,
+      "column_count": 6,
+      "empty_row_count": 0,
+      "exact_duplicate_all_rows": 0,
+      "exact_duplicate_non_empty_rows": 0,
+      "logical_key": [
+        "region",
+        "date"
+      ],
+      "logical_key_duplicates": 0,
+      "date_min": "2016-01-03",
+      "date_max": "2021-09-12",
+      "valid_date_count": 298,
+      "invalid_date_count": 0,
+      "unique_months": 69,
+      "frequency_counts": {
+        "W": 298
+      },
+      "unique_region_count": 1,
+      "regions": [
+        "India"
+      ],
+      "area_counts": {},
+      "region_group_counts": {},
+      "columns": [
+        {
+          "raw_column": "Region",
+          "stripped_column": "Region",
+          "normalised_column": "region",
+          "dtype": "str",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Date",
+          "stripped_column": "Date",
+          "normalised_column": "date",
+          "dtype": "str",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Frequency",
+          "stripped_column": "Frequency",
+          "normalised_column": "frequency",
+          "dtype": "str",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Estimated Unemployment Rate (%)",
+          "stripped_column": "Estimated Unemployment Rate (%)",
+          "normalised_column": "unemployment_rate",
+          "dtype": "float64",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 3.33,
+            "max": 30.93,
+            "mean": 8.6968,
+            "median": 8.03,
+            "std": 4.0237,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Employed",
+          "stripped_column": "Estimated Employed",
+          "normalised_column": "estimated_employed",
+          "dtype": "float64",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 76476809.0,
+            "max": 139815507.0,
+            "mean": 125306345.9362,
+            "median": 127438062.0,
+            "std": 8369110.7867,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Labour Participation Rate (%)",
+          "stripped_column": "Estimated Labour Participation Rate (%)",
+          "normalised_column": "labour_participation_rate",
+          "dtype": "float64",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 31.72,
+            "max": 46.78,
+            "mean": 40.7897,
+            "median": 40.97,
+            "std": 2.8544,
+            "coercion_losses": 0
+          }
+        }
+      ],
+      "recommendation": "Rejected (incompatible grain/frequency)",
+      "recommendation_reason": "Weekly national ('India' only) Urban series; no state breakdown."
+    },
+    {
+      "source_dataset": "dataset_b",
+      "file_name": "Unemployment_Rate_W_Total.txt",
+      "relative_path": "data/raw/dataset_b/Unemployment_Rate_W_Total.txt",
+      "file_size_bytes": 14774,
+      "sha256_prefix": "0ba6abd1fb17",
+      "banner_line": "Unemployment_Rate : Total",
+      "row_count": 298,
+      "non_empty_row_count": 298,
+      "column_count": 6,
+      "empty_row_count": 0,
+      "exact_duplicate_all_rows": 0,
+      "exact_duplicate_non_empty_rows": 0,
+      "logical_key": [
+        "region",
+        "date"
+      ],
+      "logical_key_duplicates": 0,
+      "date_min": "2016-01-03",
+      "date_max": "2021-09-12",
+      "valid_date_count": 298,
+      "invalid_date_count": 0,
+      "unique_months": 69,
+      "frequency_counts": {
+        "W": 298
+      },
+      "unique_region_count": 1,
+      "regions": [
+        "India"
+      ],
+      "area_counts": {},
+      "region_group_counts": {},
+      "columns": [
+        {
+          "raw_column": "Region",
+          "stripped_column": "Region",
+          "normalised_column": "region",
+          "dtype": "str",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Date",
+          "stripped_column": "Date",
+          "normalised_column": "date",
+          "dtype": "str",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Frequency",
+          "stripped_column": "Frequency",
+          "normalised_column": "frequency",
+          "dtype": "str",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Estimated Unemployment Rate (%)",
+          "stripped_column": "Estimated Unemployment Rate (%)",
+          "normalised_column": "unemployment_rate",
+          "dtype": "float64",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 2.88,
+            "max": 27.11,
+            "mean": 7.5665,
+            "median": 7.095,
+            "std": 3.6436,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Employed",
+          "stripped_column": "Estimated Employed",
+          "normalised_column": "estimated_employed",
+          "dtype": "float64",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 270729608.0,
+            "max": 437108777.0,
+            "mean": 398826741.2752,
+            "median": 402827858.5,
+            "std": 23336395.8572,
+            "coercion_losses": 0
+          }
+        },
+        {
+          "raw_column": " Estimated Labour Participation Rate (%)",
+          "stripped_column": "Estimated Labour Participation Rate (%)",
+          "normalised_column": "labour_participation_rate",
+          "dtype": "float64",
+          "non_null_count": 298,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 35.37,
+            "max": 49.81,
+            "mean": 43.0982,
+            "median": 43.12,
+            "std": 2.5588,
+            "coercion_losses": 0
+          }
+        }
+      ],
+      "recommendation": "Rejected (incompatible grain/frequency)",
+      "recommendation_reason": "Weekly national ('India' only) Total series; no state breakdown."
+    },
+    {
+      "source_dataset": "dataset_b",
+      "file_name": "Unemployment_Rate_-_Trailing_30_days_D_Rural.txt",
+      "relative_path": "data/raw/dataset_b/Unemployment_Rate_-_Trailing_30_days_D_Rural.txt",
+      "file_size_bytes": 57676,
+      "sha256_prefix": "7db51d38ea9c",
+      "banner_line": "Unemployment_Rate_-_Trailing_30_days : Rural",
+      "row_count": 2053,
+      "non_empty_row_count": 2053,
+      "column_count": 4,
+      "empty_row_count": 0,
+      "exact_duplicate_all_rows": 0,
+      "exact_duplicate_non_empty_rows": 0,
+      "logical_key": [
+        "region",
+        "date"
+      ],
+      "logical_key_duplicates": 0,
+      "date_min": "2016-01-29",
+      "date_max": "2021-09-14",
+      "valid_date_count": 2053,
+      "invalid_date_count": 0,
+      "unique_months": 69,
+      "frequency_counts": {
+        "D": 2053
+      },
+      "unique_region_count": 1,
+      "regions": [
+        "India"
+      ],
+      "area_counts": {},
+      "region_group_counts": {},
+      "columns": [
+        {
+          "raw_column": "Region",
+          "stripped_column": "Region",
+          "normalised_column": "region",
+          "dtype": "str",
+          "non_null_count": 2053,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Date",
+          "stripped_column": "Date",
+          "normalised_column": "date",
+          "dtype": "str",
+          "non_null_count": 2053,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Frequency",
+          "stripped_column": "Frequency",
+          "normalised_column": "frequency",
+          "dtype": "str",
+          "non_null_count": 2053,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Value",
+          "stripped_column": "Value",
+          "normalised_column": "value",
+          "dtype": "float64",
+          "non_null_count": 2053,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 2.73,
+            "max": 24.67,
+            "mean": 6.8913,
+            "median": 6.59,
+            "std": 3.1944,
+            "coercion_losses": 0
+          }
+        }
+      ],
+      "recommendation": "Rejected (incompatible grain/schema)",
+      "recommendation_reason": "Daily 30-day trailing national Rural rate ('Value' only); no states or counts."
+    },
+    {
+      "source_dataset": "dataset_b",
+      "file_name": "Unemployment_Rate_-_Trailing_30_days_D_Urban.txt",
+      "relative_path": "data/raw/dataset_b/Unemployment_Rate_-_Trailing_30_days_D_Urban.txt",
+      "file_size_bytes": 57961,
+      "sha256_prefix": "10f6eb475443",
+      "banner_line": "Unemployment_Rate_-_Trailing_30_days : Urban",
+      "row_count": 2053,
+      "non_empty_row_count": 2053,
+      "column_count": 4,
+      "empty_row_count": 0,
+      "exact_duplicate_all_rows": 0,
+      "exact_duplicate_non_empty_rows": 0,
+      "logical_key": [
+        "region",
+        "date"
+      ],
+      "logical_key_duplicates": 0,
+      "date_min": "2016-01-29",
+      "date_max": "2021-09-14",
+      "valid_date_count": 2053,
+      "invalid_date_count": 0,
+      "unique_months": 69,
+      "frequency_counts": {
+        "D": 2053
+      },
+      "unique_region_count": 1,
+      "regions": [
+        "India"
+      ],
+      "area_counts": {},
+      "region_group_counts": {},
+      "columns": [
+        {
+          "raw_column": "Region",
+          "stripped_column": "Region",
+          "normalised_column": "region",
+          "dtype": "str",
+          "non_null_count": 2053,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Date",
+          "stripped_column": "Date",
+          "normalised_column": "date",
+          "dtype": "str",
+          "non_null_count": 2053,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Frequency",
+          "stripped_column": "Frequency",
+          "normalised_column": "frequency",
+          "dtype": "str",
+          "non_null_count": 2053,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Value",
+          "stripped_column": "Value",
+          "normalised_column": "value",
+          "dtype": "float64",
+          "non_null_count": 2053,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 3.73,
+            "max": 26.49,
+            "mean": 8.5995,
+            "median": 8.1,
+            "std": 3.5463,
+            "coercion_losses": 0
+          }
+        }
+      ],
+      "recommendation": "Rejected (incompatible grain/schema)",
+      "recommendation_reason": "Daily 30-day trailing national Urban rate ('Value' only); no states or counts."
+    },
+    {
+      "source_dataset": "dataset_b",
+      "file_name": "Unemployment_Rate_-_Trailing_30_days_D_Total.txt",
+      "relative_path": "data/raw/dataset_b/Unemployment_Rate_-_Trailing_30_days_D_Total.txt",
+      "file_size_bytes": 57688,
+      "sha256_prefix": "30036a5abba2",
+      "banner_line": "Unemployment_Rate_-_Trailing_30_days : Total",
+      "row_count": 2053,
+      "non_empty_row_count": 2053,
+      "column_count": 4,
+      "empty_row_count": 0,
+      "exact_duplicate_all_rows": 0,
+      "exact_duplicate_non_empty_rows": 0,
+      "logical_key": [
+        "region",
+        "date"
+      ],
+      "logical_key_duplicates": 0,
+      "date_min": "2016-01-29",
+      "date_max": "2021-09-14",
+      "valid_date_count": 2053,
+      "invalid_date_count": 0,
+      "unique_months": 69,
+      "frequency_counts": {
+        "D": 2053
+      },
+      "unique_region_count": 1,
+      "regions": [
+        "India"
+      ],
+      "area_counts": {},
+      "region_group_counts": {},
+      "columns": [
+        {
+          "raw_column": "Region",
+          "stripped_column": "Region",
+          "normalised_column": "region",
+          "dtype": "str",
+          "non_null_count": 2053,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Date",
+          "stripped_column": "Date",
+          "normalised_column": "date",
+          "dtype": "str",
+          "non_null_count": 2053,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Frequency",
+          "stripped_column": "Frequency",
+          "normalised_column": "frequency",
+          "dtype": "str",
+          "non_null_count": 2053,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "median": null,
+            "std": null,
+            "coercion_losses": null
+          }
+        },
+        {
+          "raw_column": " Value",
+          "stripped_column": "Value",
+          "normalised_column": "value",
+          "dtype": "float64",
+          "non_null_count": 2053,
+          "null_count": 0,
+          "null_pct": 0.0,
+          "numeric_stats": {
+            "min": 3.06,
+            "max": 24.97,
+            "mean": 7.4352,
+            "median": 7.11,
+            "std": 3.2687,
+            "coercion_losses": 0
+          }
+        }
+      ],
+      "recommendation": "Rejected (incompatible grain/schema)",
+      "recommendation_reason": "Daily 30-day trailing national Total rate ('Value' only); no states or counts."
+    }
+  ],
+  "comparisons": {
+    "a1_vs_b_rural_urban": {
+      "matched_rows": 740,
+      "a1_rows_absent_from_b": 0,
+      "b_rows_in_a1_window_absent_from_a1": 31,
+      "b_rows_in_a1_window_absent_breakdown": {
+        "India": 28,
+        "Jammu & Kashmir": 2,
+        "Chandigarh": 1
+      },
+      "unemployment_rate_nonzero_diffs": 89,
+      "unemployment_rate_max_abs_diff_pp": 22.37,
+      "estimated_employed_nonzero_diffs": 313,
+      "estimated_employed_max_abs_diff": 3139893.0,
+      "labour_participation_nonzero_diffs": 89,
+      "labour_participation_max_abs_diff_pp": 7.95,
+      "top_ur_discrepancies": [
+        {
+          "region": "Telangana",
+          "month": "2020-05",
+          "area": "Rural",
+          "a1_rate": 34.01,
+          "b_rate": 11.64,
+          "abs_diff_pp": 22.37
+        },
+        {
+          "region": "Madhya Pradesh",
+          "month": "2020-05",
+          "area": "Urban",
+          "a1_rate": 40.49,
+          "b_rate": 20.89,
+          "abs_diff_pp": 19.6
+        },
+        {
+          "region": "Jammu & Kashmir",
+          "month": "2020-05",
+          "area": "Rural",
+          "a1_rate": 2.22,
+          "b_rate": 20.87,
+          "abs_diff_pp": 18.65
+        },
+        {
+          "region": "Kerala",
+          "month": "2020-06",
+          "area": "Rural",
+          "a1_rate": 27.66,
+          "b_rate": 10.31,
+          "abs_diff_pp": 17.35
+        },
+        {
+          "region": "Telangana",
+          "month": "2020-05",
+          "area": "Urban",
+          "a1_rate": 36.57,
+          "b_rate": 21.4,
+          "abs_diff_pp": 15.17
+        }
+      ]
+    },
+    "a1_weighted_vs_a2": {
+      "overlap_months": [
+        "2020-01",
+        "2020-02",
+        "2020-03",
+        "2020-04",
+        "2020-05",
+        "2020-06"
+      ],
+      "matched_state_months": 158,
+      "ur_diffs_gt_0_5_pp": 32,
+      "ur_max_abs_diff_pp": 20.0807,
+      "ur_median_abs_diff_pp": 0.0045,
+      "emp_max_abs_diff": 5375861.0,
+      "lpr_max_abs_diff_pp": 10.02,
+      "top_ur_discrepancies": [
+        {
+          "region": "Telangana",
+          "month": "2020-05",
+          "a1_area_rows": 2,
+          "a1_weighted_rate": 34.78,
+          "a2_rate": 14.7,
+          "abs_diff_pp": 20.08
+        },
+        {
+          "region": "Puducherry",
+          "month": "2020-05",
+          "a1_area_rows": 1,
+          "a1_weighted_rate": 75.0,
+          "a2_rate": 58.19,
+          "abs_diff_pp": 16.81
+        },
+        {
+          "region": "Jammu & Kashmir",
+          "month": "2020-05",
+          "a1_area_rows": 2,
+          "a1_weighted_rate": 5.22,
+          "a2_rate": 18.74,
+          "abs_diff_pp": 13.52
+        },
+        {
+          "region": "Uttarakhand",
+          "month": "2020-03",
+          "a1_area_rows": 1,
+          "a1_weighted_rate": 8.15,
+          "a2_rate": 19.85,
+          "abs_diff_pp": 11.7
+        },
+        {
+          "region": "Himachal Pradesh",
+          "month": "2020-06",
+          "a1_area_rows": 2,
+          "a1_weighted_rate": 2.09,
+          "a2_rate": 13.47,
+          "abs_diff_pp": 11.38
+        }
+      ]
+    },
+    "a2_vs_b_total": {
+      "matched_state_months": 267,
+      "ur_nonzero_diffs": 19,
+      "ur_max_abs_diff_pp": 1.04,
+      "emp_nonzero_diffs": 22,
+      "emp_max_abs_diff": 333774.0,
+      "months_with_diffs": [
+        "2020-09",
+        "2020-10"
+      ]
+    },
+    "dataset_b_weighting_validation": {
+      "two_area_state_months_tested": 1700,
+      "max_abs_diff_vs_reported_total_pp": 0.009141,
+      "median_abs_diff_vs_reported_total_pp": 0.002653
+    },
+    "a1_coverage_and_anomalies": {
+      "total_states_uts": 28,
+      "complete_28_row_states": 20,
+      "incomplete_states": [
+        {
+          "region": "Assam",
+          "valid_rows": 26,
+          "unique_months": 14,
+          "rural_months": 12,
+          "urban_months": 14
+        },
+        {
+          "region": "Chandigarh",
+          "valid_rows": 12,
+          "unique_months": 12,
+          "rural_months": 0,
+          "urban_months": 12
+        },
+        {
+          "region": "Goa",
+          "valid_rows": 24,
+          "unique_months": 13,
+          "rural_months": 12,
+          "urban_months": 12
+        },
+        {
+          "region": "Jammu & Kashmir",
+          "valid_rows": 21,
+          "unique_months": 12,
+          "rural_months": 11,
+          "urban_months": 10
+        },
+        {
+          "region": "Meghalaya",
+          "valid_rows": 27,
+          "unique_months": 14,
+          "rural_months": 14,
+          "urban_months": 13
+        },
+        {
+          "region": "Puducherry",
+          "valid_rows": 26,
+          "unique_months": 14,
+          "rural_months": 12,
+          "urban_months": 14
+        },
+        {
+          "region": "Sikkim",
+          "valid_rows": 17,
+          "unique_months": 12,
+          "rural_months": 5,
+          "urban_months": 12
+        },
+        {
+          "region": "Uttarakhand",
+          "valid_rows": 27,
+          "unique_months": 14,
+          "rural_months": 13,
+          "urban_months": 14
+        }
+      ],
+      "zero_rate_rows": 11,
+      "ge_50_rate_rows": 9,
+      "a2_swapped_coordinates_note": "a2 'longitude' range [10.85, 33.78] is Indian latitude; 'latitude' range [71.19, 92.94] is Indian longitude."
+    }
+  },
+  "decision": {
+    "canonical_primary_file": "data/raw/dataset_a/Unemployment in India.csv",
+    "dataset_a_supplementary": "Keep separate; do not merge with primary due to grain mismatch and 20.08 pp May 2020 vintage gap.",
+    "dataset_b": "Rejected for merging due to .txt banner format, mixed India/state rows, grain differences, and 22.37 pp May 2020 vintage gap."
+  }
+}

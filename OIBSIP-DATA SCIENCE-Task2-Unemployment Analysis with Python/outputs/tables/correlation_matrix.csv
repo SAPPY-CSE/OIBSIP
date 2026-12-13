@@ -1,0 +1,4 @@
+,unemployment_rate,estimated_employed,labour_participation_rate
+unemployment_rate,1.0,-0.20676845983303305,0.04124024818282893
+estimated_employed,-0.20676845983303305,1.0,-0.041695189849741646
+labour_participation_rate,0.04124024818282893,-0.041695189849741646,1.0

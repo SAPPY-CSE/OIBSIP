@@ -1,0 +1,13 @@
+# Keep raw/processed data, environments, binary figures, and large JSON/CSV outputs out of Graphify
+/data/
+/.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+/outputs/figures/
+/outputs/tables/
+/outputs/reports/dataset_audit.json
+*.png
+*.csv
+*.txt
+*.json

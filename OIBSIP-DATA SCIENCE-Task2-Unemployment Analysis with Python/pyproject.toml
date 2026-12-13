@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unemployment-eda"
+version = "0.1.0"
+description = "Exploratory data analysis of unemployment across India before and during the COVID-19 pandemic."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "pandas>=2.2,<3.0",
+    "numpy>=1.26,<3.0",
+    "matplotlib>=3.8,<4.0",
+    "seaborn>=0.13,<1.0",
+    "jupyterlab>=4.2,<5.0",
+    "ipykernel>=6.29,<7.0",
+    "pytest>=8.0,<10.0",
+    "kaggle>=1.6,<2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

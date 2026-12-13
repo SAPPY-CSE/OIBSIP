@@ -1,0 +1,5 @@
+definition,covid_period,month_count,start_month,end_month,mean_unemployment_rate,median_unemployment_rate,mean_labour_participation_rate,mean_estimated_employed_count,abs_change_ur_pp,rel_change_ur_pct,abs_change_lpr_pp,abs_change_employed_count,rel_change_employed_pct
+Primary (Pre-COVID < 2020-03-01 vs COVID >= 2020-03-01),Pre-COVID,50,2016-01,2020-02,6.5892,6.68,44.0098,404451830.66,,,,,
+Primary (Pre-COVID < 2020-03-01 vs COVID >= 2020-03-01),COVID/lockdown,18,2020-03,2021-08,9.631111111111112,8.145,40.07666666666667,381963719.5555556,3.041911111111112,46.16510518896242,-3.9331333333333305,-22488111.104444444,-5.5601457082657975
+Sensitivity (2020-03 transition excluded; >= 2020-04-01),Pre-COVID,50,2016-01,2020-02,6.5892,6.68,44.0098,404451830.66,,,,,
+Sensitivity (2020-03 transition excluded; >= 2020-04-01),COVID/lockdown,17,2020-04,2021-08,9.682941176470589,7.97,39.96941176470588,381147423.2941176,3.093741176470589,46.95169635874748,-4.040388235294117,-23304407.365882397,-5.76197351557375
